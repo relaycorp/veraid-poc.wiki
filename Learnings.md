@@ -7,7 +7,7 @@
 We could leverage the following third-party libraries:
 
 - On Android and the JVM:
-  - `dnsjava` for DNSSEC verification.
+  - `dnsjava` for DNSSEC verification. However, I had to [fork it](https://github.com/gnarea/dnsjava) to [expose some members](https://github.com/dnsjava/dnsjava/issues/255).
 - On JS:
   - .
 
