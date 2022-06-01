@@ -7,7 +7,7 @@
 We could leverage the following third-party libraries:
 
 - On Android and the JVM:
-  - `dnsjava` for DNSSEC verification. However, I had to [fork it](https://github.com/gnarea/dnsjava) to [expose some members](https://github.com/dnsjava/dnsjava/issues/255). I also considered MiniDNS as an alternative to dnsjava, but its [DNSSEC/DANE implementation has some serious issues](https://github.com/MiniDNS/minidns/issues/105).
+  - `dnsjava` for DNSSEC verification. However, I had to [fork it to expose some members](https://github.com/dnsjava/dnsjava/compare/master...gnarea:public-dnssec-validation) (see [dnsjava#255](https://github.com/dnsjava/dnsjava/issues/255)). I also considered MiniDNS as an alternative to dnsjava, but its [DNSSEC/DANE implementation has some serious issues](https://github.com/MiniDNS/minidns/issues/105).
 - On JS:
   - .
 
