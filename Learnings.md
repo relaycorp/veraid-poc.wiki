@@ -26,4 +26,8 @@ We'll have to build the following libraries:
 ### Relaycorp libraries
 
 - Awala core.
+
+## Data storage requirements
+
+The full DNSSEC response for `_vera.chores.fans/TXT` used ~3 kib when using the DNS wire format and ~4.5 kib when using text.
  
