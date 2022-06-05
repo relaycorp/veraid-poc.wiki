@@ -18,6 +18,7 @@ We'll have to build the following libraries:
   - There are zero tests.
   - We'd only need a subset of the library: [`dnssec-verifier.js`](https://github.com/netkicorp/dnssecjs/blob/c6679ca6c71d076e4f59c2f2a9c6df150df1b59e/lib/dnssec-verifier.js) and part of [`utils.js`](https://github.com/netkicorp/dnssecjs/blob/c6679ca6c71d076e4f59c2f2a9c6df150df1b59e/lib/utils.js).
 - Relaycorp `crypto` libraries (JS and JVM), by factoring out some code from the Awala core libraries -- namely, the code involving X.509 `Certificate`s, CMS `SignedData` values and RSA keys. We may want to migrate CMS `EnvelopedData` too for consistency.
+  - `Certificate.getCertificationPath()` should work with Vera's critical extension, which [requires us to define a new `PKIXCertPathChecker` and pass it to `PKIXParameters.addCertPathChecker()`](https://dev-crypto.bouncycastle.narkive.com/6lFAJhL1/inconsincy-between-bouncy-castle-and-default-provider).
 
 ### Third-party tools
 
