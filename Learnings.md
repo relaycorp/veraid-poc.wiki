@@ -4,7 +4,7 @@
 
 ### DNSSEC libraries
 
-We don't need a complete DNSSEC implementation: We just need the verification of the DS/DNSKEY/RRSIG records in the chain. We don't need support for DNS lookups, for example.
+We don't need a complete DNSSEC implementation: We just need the verification of the DS/DNSKEY/RRSIG records in a given chain. We don't need support for DNS lookups, for example.
 
 On Android and the JVM, we can use `dnsjava`, but we'd have to work with its author to expose the DNSSEC verification, which is currently internal (see [dnsjava#255](https://github.com/dnsjava/dnsjava/issues/255)). We also considered MiniDNS as an alternative to dnsjava, but its [DNSSEC/DANE implementation has some serious issues](https://github.com/MiniDNS/minidns/issues/105).
 
